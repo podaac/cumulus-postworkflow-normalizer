@@ -15,6 +15,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Security
 
 
+## [0.8.0]
+
+### Added
+### Changed
+- Updated python libraries
+### Deprecated
+### Removed
+### Fixed
+### Security
+
+
 ## [0.7.0]
 
 ### Added
